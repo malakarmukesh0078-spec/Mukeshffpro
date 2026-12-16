@@ -1342,7 +1342,7 @@ def access_token_route():
     if request.method == "OPTIONS":
         return ("", 204)
     raw = (
-        request.args.get("token")
+        request.args.get("jwt_token")
         or request.args.get("access_token")
         or request.args.get("at")
         or ""
